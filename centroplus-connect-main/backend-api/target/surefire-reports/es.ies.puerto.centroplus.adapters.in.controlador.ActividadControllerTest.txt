@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: es.ies.puerto.centroplus.adapters.in.controlador.ActividadControllerTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.731 s -- in es.ies.puerto.centroplus.adapters.in.controlador.ActividadControllerTest
